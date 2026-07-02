@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT</title>
+</head>
+<body>
+    <h1>CONTACT US</h1>
+    <form action = "index.html">
+        <label for = "name">Name</label>
+        <input type = "text" name = "name"placeholder = "enter your name" required>
+        <br>
+        <label for = "email">Email</label>
+        <input type = "email" name = "email" placeholder = "enter your email " required>
+        <br>
+        <label for = "phone">Phone number</label>
+        <input type = "number" name = "phone" placeholder = "enter your phone number" min="1000000000" max = "9999999999" required>
+        <br>
+        <label for = "destination">Destination</label>
+        <select name = "destination" id = "destination" required>
+            <option value = "">Select a destination</option>
+            <option value = "japan">Japan</option>
+            <option value = "paris">Paris</option>
+            <option value = "australia">Australia</option>
+            <option value = "dubai">Dubai</option>
+        </select>
+        <br>
+        <label for = "num">Number of Travellers</label>
+        <input type = "number" name = "num" placeholder = "number of travellers" min = "1">
+        <br>
+        <label for = "date">Date of Travel</label>
+        <input type = "date" name = "date" required>
+        <br>
+        <input type = "checkbox" name = "facilities" value = "accommodation">Accommodation
+        <input type = "checkbox" name = "facilities" value = "transportation">Transportation
+        <input type = "checkbox" name = "facilities" value = "hotel">Hotel
+        <input type = "checkbox" name = "facilities" value = "meals">Meals
+        <br>
+        <label for = "message">Message</label>
+        <textarea name = "message" placeholder = "enter your message"></textarea>
+        <br>
+        <button type="submit">Submit</button>
+        <br>
+        <button type = "reset">RESET</button>
+    </form>
+</body>
+</html>
